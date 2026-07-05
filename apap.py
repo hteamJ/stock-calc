@@ -31,7 +31,7 @@ if st.session_state.stock_info:
         # 2. 슬라이더 설정
         st.subheader("투자 가정 설정")
         growth = st.slider("연간 성장률 (%)", 0, 100, 30) / 100
-        target_per = st.slider("목표 PER", 5, 100, 30)
+        target_per = st.slider("목표 PER", 5, 500, 50)
         wacc = st.slider("할인율 (%)", 1, 20, 10) / 100
         
         # 3. 계산 로직
